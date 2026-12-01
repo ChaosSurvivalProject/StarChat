@@ -1,3 +1,17 @@
+> # ⛔ 本仓库已停更 / DEPRECATED
+>
+> **本仓库已停止维护，功能已合并进正式项目 [StarRealm](https://github.com/ChaosSurvivalProject/StarRealm)。**
+>
+> StarChat 的跨服聊天玩法（全服/单服频道、来源服务器中文名、Java/基岩双端）已被重写并融合进 StarRealm，且补齐了原实现的残缺：StarChat 原本只有一个 Velocity 代理单文件（后端与客户端都不参与），现在重写为**服务端权威 + 代理路由 + 客户端显示**三方配合系统，新增私聊/reply、玩家屏蔽、防刷屏限速、消息净化防伪造、按 id 幂等去重与 Fabric 客户端来源高亮。原单文件实现中的 MiniMessage 基岩兼容限制、无协议定义、无客户端等缺陷均已修复。本仓库不再接受新功能与 PR。
+>
+> - 🆕 新仓库：**https://github.com/ChaosSurvivalProject/StarRealm**
+> - 📦 可下载生成物：新仓库 Releases（`starrealm.jar` 服务端 + `starrealm-velocity.jar` 代理 + `starrealm-fabric-1.0.0.jar` 客户端）
+> - 📖 跨服聊天说明：新仓库 README「跨服聊天（服务器 + 客户端配合）」章节
+> - ⌨️ 新命令：`/chat msg`（`/msg` 私聊）· `/chat reply`（`/r`）· `/chat channel` · `/chat ignore`
+
+
+---
+
 > ## 星穹旅驿出品 · Chaos Survival Project
 > 
 > 本插件/模组由 **星穹旅驿（Chaos Survival Project）** 团队开发维护。
